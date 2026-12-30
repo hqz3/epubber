@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Epubber",
+  "description": "Turn a webpage into an EPUB",
+  "version": "1.0.0",
+  "action": {
+    "default_title": "Epubber"
+  },
+  "permissions": ["activeTab", "scripting"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  }
+}
